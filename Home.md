@@ -1,7 +1,13 @@
-# Welcome to the vidi wiki!
+### Layer names notation
+
+`[LAYER_TYPE:]SCHEMA_NAME.TABLE_NAME` (`vt:exampleschema.exampletable`)
+
+`LAYER_TYPE` defines the type of currently displayed layer. It can have values `t` (tile layer), `v` (vector layer), `vt` (vector tile layer). Empty `LAYER_TYPE` has the same value as the `t` value. 
+
+Data is stored in the table `TABLE_NAME` in the database scheme `SCHEMA_NAME`. Depending on `meta` layer settings data can have a different representation, specified by`LAYER_TYPE`.
 
 
-## Application initialization workflow
+### Application initialization workflow
 
 [https://github.com/sashuk/vidi/issues/142](https://github.com/sashuk/vidi/issues/142)
 
