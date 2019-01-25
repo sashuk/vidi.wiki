@@ -1,6 +1,6 @@
 ### Layer names notation
 
-`[LAYER_TYPE:]SCHEMA_NAME.TABLE_NAME` (`vt:exampleschema.exampletable`)
+`[LAYER_TYPE:]SCHEMA_NAME.TABLE_NAME` (`mvt:exampleschema.exampletable`)
 
 `LAYER_TYPE` defines the type of currently displayed layer. It can have values `t` (tile layer), `v` (vector layer), `mvt` (vector tile layer). Empty `LAYER_TYPE` has the same value as the `t` value. 
 
